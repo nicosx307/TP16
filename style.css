@@ -1,0 +1,88 @@
+body{
+    background-color: blueviolet;
+}
+.titulo1{
+    color: aliceblue;
+    padding: 20px;
+    border: 10px;
+    text-align: center;
+}
+.titulo2{
+    color: aliceblue;
+    text-align: center;
+}
+.n1{
+    color: antiquewhite;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+.n2{
+    color: aliceblue;
+    text-align: center;
+}
+.video1{
+  display: block;
+  margin: 0 auto;
+}
+.titulo3{
+    color: aliceblue;
+    text-align: center;
+}
+.titulo4{
+    color: aliceblue;
+    text-align: center;
+}
+.n3{
+    color: antiquewhite;
+    font-family: 'Times New Roman', Times, serif;
+    text-align: center;
+}
+.img1{
+  margin: 10px;
+  border: 20px;
+  padding: 70px;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+tr{
+    color: rgb(215, 238, 10);
+    padding: 20px;
+    font-family: 'Times New Roman', Times, serif;
+}
+.titulo5{
+    color: aliceblue;
+    text-align: center;
+}
+.titulo6{
+    color: aliceblue;
+    text-align: center;
+}
+.titulo7{
+    color: aliceblue;
+    text-align: center;
+}
+.titulo8{
+    color: aliceblue;
+    text-align: center;
+}
+.n4{
+    color: antiquewhite;
+    text-align: center;
+    font-family: 'Times New Roman', Times, serif
+}
+.titulo9{
+    color: aliceblue;
+    text-align: center;
+}
+.img2{
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    width: 600px;
+    height: 300;
+}
+nav{
+    color: skyblue;
+    width: 100%;
+
+}
